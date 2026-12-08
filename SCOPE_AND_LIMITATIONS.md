@@ -8,19 +8,24 @@
 - FluxScope_Huawei_部署方案与使用说明.md。
 - 造物 Studio V2.0 README、AGENTS.md、RESEARCH_AND_GAPS.md。
 - GPT_Memory_Bridge.html 的历史需求与能力说明。
-- 其他项目的历史索引、测试规范和用户近期对话。
+- AI_COLLABORATION_FRAMEWORK_V1.1.md 与测试报告。
+- AI_Memory_Archive_V2_Index.md：索引记录 103 份原件、14 个类别、约 148.67 MiB。
+- Battery_System_AB 架构总纲、AA-Split v0.9.4 验收说明和其他项目资料。
 
 ## 已整理的内容
 - 长期工作背景和沟通偏好。
 - SOC 研究主线、GRU 连续历史、MK-MMD 对齐、SHAP 解释与论文写作约束。
 - FluxScope A/B/C 架构、功能需求、版本节点和测试边界。
+- 早期 Battery System A/B 独立云中心、多对多授权、USB NCM 的架构决策。
 - 造物 Studio V2.0 的定位、功能、设计、安全和差距。
 - GPT Memory Bridge 跨账户迁移目标。
-- SOS/TR、C-Drive-Monitor、AI-API-Hub、微信小程序和远程开发环境索引。
+- SOS/TR、AA-Split、C-Drive-Monitor、AI-API-Hub、微信小程序和远程开发环境索引。
+- 103 份历史原件的分类目录摘要及未公开原因。
 - 跨账户资料组织、来源标记、冲突和增量更新规则。
 
 ## 未包含或未完整恢复
 - 当前账户全部聊天的逐字原文和平台后台导出。
+- AI_Memory_Archive_V2.zip 的原始字节。该 ZIP 包含未经本次逐项重新审查的科研数据、实验文件、软件二进制、源码、第三方论文和截图，不直接公开。
 - 所有图片、截图、视频、压缩包、Word/PDF、实验 CSV、源码和模型权重的原始字节。
 - 历史文件库中尚未读取或尚未筛选的所有文件。
 - 账户原生 Memory 数据结构、设置、聊天列表和平台内部状态。
