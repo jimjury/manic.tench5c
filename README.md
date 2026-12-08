@@ -5,10 +5,12 @@
 ## 从这里开始
 
 1. 阅读 [START_HERE.md](START_HERE.md)。
-2. 阅读 [CORE_MEMORY.md](CORE_MEMORY.md) 了解稳定背景和工作方式。
+2. 阅读 [CORE_MEMORY.md](CORE_MEMORY.md) 了解稳定背景与工作方式。
 3. 阅读 [ACCOUNT_INDEX.md](ACCOUNT_INDEX.md) 了解各账户档案及来源区分。
-4. 按任务进入 [projects/](projects/) 中的专项资料。
-5. 需要增加另一个账户时，先按 [imports/IMPORT_GUIDE.md](imports/IMPORT_GUIDE.md) 新建账户目录，不覆盖已有账户。
+4. 首个账户的资料入口：[account-01](accounts/account-01/PROFILE.md)。
+5. 读取 [历史原件归档目录](accounts/account-01/SOURCE_ARCHIVE_CATALOG.md)，了解此前已整理的 103 份原件及其边界。
+6. 按任务进入 [projects/](projects/) 中的专项资料。
+7. 需要增加另一个账户时，先按 [imports/IMPORT_GUIDE.md](imports/IMPORT_GUIDE.md) 新建账户目录，不覆盖已有账户。
 
 ## 目录
 
@@ -19,6 +21,7 @@
 - imports/：新账户导入、去重、冲突处理和更新流程。
 - CORE_MEMORY.md：新账户优先读取的短入口。
 - CHANGELOG.md：仓库内容变更记录。
+- SCOPE_AND_LIMITATIONS.md：本次迁移来源、覆盖范围和缺失声明。
 
 ## 关键原则
 
