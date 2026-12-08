@@ -9,11 +9,17 @@
 - 账户编号规则：未来账户依次使用 account-02、account-03……。
 - 公开范围：本目录已脱敏后进入公开 GitHub 仓库。不得补入密码、邮箱、令牌、私钥、私人连接配置、精确位置或其他敏感凭据。
 
+## 已公开的历史主记忆
+- MASTER_MEMORY_SANITIZED.md：由 2026-12-01 历史主记忆文件整理，保留主要研究、项目、工具、写作、开发和迁移上下文；已对邮箱、IP、私有路径和凭据值进行脱敏。
+- SOURCE_ARCHIVE_CATALOG.md：记录历史 AI_Memory_Archive_V2 中 103 份原件、14 个类别和未公开原因。
+- CONVERSATION_INDEX.md：重要历史对话主题索引。
+- MEMORY.md / DECISIONS.md / PROJECTS.md：稳定记忆、重要决定和项目入口。
+
 ## 已发现的历史归档资产
 文件库中存在 AI_Memory_Archive_V2_20261201.zip（约 144 MB）和 AI_Memory_Archive_V2_Index.md。配套索引记录 103 份原件、14 个类别，约 148.67 MiB。该包包含科研文档、数据表、实验结果、可编辑图、软件工程、二进制和截图。本次只公开其脱敏目录摘要，未公开原始 ZIP；详情见 SOURCE_ARCHIVE_CATALOG.md。
 
 ## 主要来源文件
-- 历史主记忆：AI_Master_Memory_20261201.md（2026-12-01；账户文件库中的历史文档，内容经本次归档筛选和脱敏，不原样公开）。
+- 历史主记忆：AI_Master_Memory_20261201.md（2026-12-01；公开版本见 MASTER_MEMORY_SANITIZED.md）。
 - SOC 专项交接：SOC论文_完整研究与写作交接说明.md。
 - 造物 Studio：README、AGENTS、RESEARCH_AND_GAPS、测试报告等历史文件。
 - FluxScope：FluxScope_Huawei_部署方案与使用说明.md 及历史项目讨论。
